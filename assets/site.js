@@ -41,6 +41,22 @@
     }
   });
 
+  // Sub-tabs inside a panel (Season 1: Hiscores | PVP standings). The first sub-panel starts shown; without
+  // JavaScript they all show, stacked.
+  Array.prototype.slice.call(document.querySelectorAll('[data-subtabs]')).forEach(function (group) {
+    var buttons = Array.prototype.slice.call(group.querySelectorAll('[data-sub]'));
+    var panelOf = function (b) { return document.querySelector('[data-subpanel="' + b.getAttribute('data-sub') + '"]'); };
+    function pick(active) {
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', b === active ? 'true' : 'false');
+        var panel = panelOf(b);
+        if (panel) panel.hidden = b !== active;
+      });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { pick(b); }); });
+    pick(buttons[0]);
+  });
+
   // Arrow keys move between tabs, as people expect from a tab strip.
   document.querySelector('[role="tablist"]').addEventListener('keydown', function (e) {
     var i = ids.indexOf(fromHash() || ids[0]);

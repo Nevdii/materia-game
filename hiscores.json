@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T02:53:45.823Z",
+  "updatedAt": "2026-11-30T02:14:03.756Z",
   "pvpRange": 50,
   "barMax": 1100,
   "bosses": [
@@ -4416,11 +4416,11 @@
         "reno"
       ],
       "currentBoss": "sample-h0512",
-      "power": 150,
-      "materiaCount": 52,
-      "equippedValue": 215,
-      "equippedMin": 215,
-      "equippedMax": 215,
+      "power": 181,
+      "materiaCount": 62,
+      "equippedValue": 265,
+      "equippedMin": 265,
+      "equippedMax": 265,
       "pets": [],
       "loadout": [
         {
@@ -4428,11 +4428,11 @@
           "name": "Buster Sword",
           "slots": [
             {
-              "name": "Leviathan",
+              "name": "Odin",
               "color": "red"
             },
             {
-              "name": "Ramuh",
+              "name": "Kjata",
               "color": "red"
             }
           ]
@@ -4442,12 +4442,12 @@
           "name": "Titan Bangle",
           "slots": [
             {
-              "name": "Titan",
+              "name": "Leviathan",
               "color": "red"
             },
             {
-              "name": "Chocobo Lure",
-              "color": "purple"
+              "name": "Phoenix",
+              "color": "red"
             }
           ]
         }
@@ -4464,9 +4464,14 @@
           "qty": 1
         },
         {
+          "name": "Chocobo Lure",
+          "color": "purple",
+          "qty": 1
+        },
+        {
           "name": "Choco/Mog",
           "color": "red",
-          "qty": 18
+          "qty": 22
         },
         {
           "name": "Ifrit",
@@ -4476,7 +4481,12 @@
         {
           "name": "Kjata",
           "color": "red",
-          "qty": 3
+          "qty": 2
+        },
+        {
+          "name": "Leviathan",
+          "color": "red",
+          "qty": 1
         },
         {
           "name": "Odin",
@@ -4491,17 +4501,17 @@
         {
           "name": "Ramuh",
           "color": "red",
-          "qty": 2
+          "qty": 3
         },
         {
           "name": "Shiva",
           "color": "red",
-          "qty": 13
+          "qty": 15
         },
         {
           "name": "Titan",
           "color": "red",
-          "qty": 1
+          "qty": 3
         }
       ],
       "pvpWins": 0,

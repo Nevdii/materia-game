@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=0.86.5">
+  <link rel="stylesheet" href="assets/style.css?v=0.87.0">
 </head>
 <body>
   <header class="hero">
@@ -23,6 +23,7 @@
         <a href="#guide" role="tab" id="tab-guide" aria-controls="panel-guide" aria-selected="false" data-tab="guide">Read the Guide</a>
         <a href="#hiscores" role="tab" id="tab-hiscores" aria-controls="panel-hiscores" aria-selected="false" data-tab="hiscores">See the Hiscores</a>
         <a href="#pvp" role="tab" id="tab-pvp" aria-controls="panel-pvp" aria-selected="false" data-tab="pvp">PVP</a>
+        <a href="#season1" role="tab" id="tab-season1" aria-controls="panel-season1" aria-selected="false" data-tab="season1">Season 1</a>
         <a href="#patchnotes" role="tab" id="tab-patchnotes" aria-controls="panel-patchnotes" aria-selected="false" data-tab="patchnotes">Patch Notes</a>
       </nav>
     </div>
@@ -722,6 +723,78 @@
     </section>
   </section>
 
+  <section class="panel" id="panel-season1" role="tabpanel" aria-labelledby="tab-season1" data-panel="season1">
+    <section class="section">
+      <h2>Season 1</h2>
+      <p class="muted">The first season of the Materia Game has ended. These are the final standings, kept here for good &mdash; the Hiscores and PVP tabs are for the new season.</p>
+      <div class="subtabs" role="group" aria-label="Season 1 standings" data-subtabs="s1">
+        <button type="button" class="subtab" data-sub="s1-hiscores" aria-pressed="true">Hiscores</button>
+        <button type="button" class="subtab" data-sub="s1-pvp" aria-pressed="false">PVP standings</button>
+      </div>
+    </section>
+    <div data-subpanel="s1-hiscores">
+    <section class="section" id="s1-hiscores">
+      <h3>Hiscores</h3>
+      <p class="muted">Ranked by bosses defeated &mdash; a third boss kill always outranks better materia. Players on the same number of bosses are ordered by the strength of their collection. You appear here once you've equipped a materia.</p>
+
+      <div id="s1-hs-banner" class="banner" hidden></div>
+      <div id="s1-hs-stats" class="stat-row" aria-live="polite"></div>
+
+      <div class="toolbar">
+        <label class="search"><span class="sr-only">Find a player</span>
+          <input id="s1-hs-search" type="search" placeholder="Find a player..." autocomplete="off">
+        </label>
+        <span id="s1-hs-updated" class="muted"></span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="hiscores" id="s1-hs-table">
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th>Player</th>
+              <th>Bosses defeated</th>
+              <th>Equipped Materia Power</th>
+              <th>Current Boss</th>
+            </tr>
+          </thead>
+          <tbody id="s1-hs-body"><tr><td colspan="5" class="muted">Loading...</td></tr></tbody>
+        </table>
+      </div>
+      <p class="muted small">Equipped Materia Power is the combined value of the materia a player has equipped. For Deathblow, which is rolled each fight, it shows the average.</p>
+    </section></div>
+    <div data-subpanel="s1-pvp">
+    <section class="section" id="s1-pvp">
+      <h3>PVP standings</h3>
+      <p class="muted">Players can challenge each other with <strong>Battle a Chatter</strong>. This board counts <strong>honourable</strong> battles: fights where both players' Materia Values were within <span id="s1-pvp-range">50</span> of each other. You can challenge anyone, but only a win in an honourable battle counts here.</p>
+
+      <div id="s1-pvp-banner" class="banner" hidden></div>
+      <div id="s1-pvp-stats" class="stat-row" aria-live="polite"></div>
+
+      <div class="toolbar">
+        <label class="search"><span class="sr-only">Find a player</span>
+          <input id="s1-pvp-search" type="search" placeholder="Find a player..." autocomplete="off">
+        </label>
+        <span id="s1-pvp-updated" class="muted"></span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="hiscores" id="s1-pvp-table">
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th>Player</th>
+              <th class="num">Honourable wins</th>
+              <th class="num">Honourable battles</th>
+            </tr>
+          </thead>
+          <tbody id="s1-pvp-body"><tr><td colspan="4" class="muted">Loading...</td></tr></tbody>
+        </table>
+      </div>
+      <p class="muted small">Ranked by honourable wins, then by honourable battles fought. A battle counts for both players, but only the winner gets the win.</p>
+    </section></div>
+  </section>
+
   <section class="panel" id="panel-patchnotes" role="tabpanel" aria-labelledby="tab-patchnotes" data-panel="patchnotes">
     <section class="section">
       <h2>Patch Notes</h2>
@@ -828,7 +901,7 @@
     </div>
   </footer>
 
-  <script src="assets/site.js?v=0.86.5"></script>
-  <script src="assets/hiscores.js?v=0.86.5"></script>
+  <script src="assets/site.js?v=0.87.0"></script>
+  <script src="assets/hiscores.js?v=0.87.0"></script>
 </body>
 </html>

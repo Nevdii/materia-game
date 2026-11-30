@@ -1,13 +1,18 @@
-// Renders site/hiscores.json (written by the bot) into the Hiscores table.
+// Renders site/hiscores.json (written by the bot) into the Hiscores and PVP tables, and the frozen
+// site/season1.json (made once by `npm run freeze-season1`) into the Season 1 tab's copies of them.
 // Plain script, no dependencies. Player names are inserted with textContent
 // so a hostile Twitch name can never inject markup.
 
-(function () {
-  var body = document.getElementById('hs-body');
-  var stats = document.getElementById('hs-stats');
-  var banner = document.getElementById('hs-banner');
-  var updated = document.getElementById('hs-updated');
-  var search = document.getElementById('hs-search');
+// `p` is the id prefix ('' for the live tabs, 's1-' for Season 1), `url` the JSON to load, and
+// `missing` the message shown when that file isn't there (Season 1 before it has been frozen).
+function mountBoards(p, url, missing) {
+  var body = document.getElementById(p + 'hs-body');
+  var stats = document.getElementById(p + 'hs-stats');
+  var banner = document.getElementById(p + 'hs-banner');
+  var updated = document.getElementById(p + 'hs-updated');
+  var search = document.getElementById(p + 'hs-search');
+  if (!body) return;
+  var frozen = p !== ''; // Season 1 is a finished season: "Final standings", not "Updated 3 min ago"
   var data = null;
   var openSpare = {}; // players whose "Materia." list is expanded (kept across searches/refreshes)
 
@@ -64,7 +69,7 @@
     toggle.appendChild(caret);
 
     var panel = el('div', 'spare-list');
-    var panelId = 'spare-' + name.replace(/[^a-z0-9]/gi, '_');
+    var panelId = p + 'spare-' + name.replace(/[^a-z0-9]/gi, '_');
     panel.id = panelId;
     toggle.setAttribute('aria-controls', panelId);
     if (spare.length === 0) {
@@ -101,7 +106,7 @@
     [
       [entries.length, 'players ranked'],
       [totalKills, 'boss clears'],
-      [topBoss + ' / ' + data.bosses.length, 'furthest progress'],
+      [data.bosses.length ? topBoss + ' / ' + data.bosses.length : '-', 'furthest progress'],
     ].forEach(function (pair) {
       var box = el('div', 'stat');
       box.appendChild(el('div', 'value', String(pair[0])));
@@ -191,9 +196,9 @@
   }
 
   // ---- PVP tab: honourable battles, from the same hiscores.json ----
-  var pvpBody = document.getElementById('pvp-body');
-  var pvpStats = document.getElementById('pvp-stats');
-  var pvpSearch = document.getElementById('pvp-search');
+  var pvpBody = document.getElementById(p + 'pvp-body');
+  var pvpStats = document.getElementById(p + 'pvp-stats');
+  var pvpSearch = document.getElementById(p + 'pvp-search');
 
   function pvpOrder() {
     // Most honourable wins first, then most honourable battles, then name.
@@ -206,11 +211,11 @@
 
   function renderPvp() {
     if (!pvpBody) return;
-    var range = document.getElementById('pvp-range');
+    var range = document.getElementById(p + 'pvp-range');
     if (range && data.pvpRange !== undefined) range.textContent = String(data.pvpRange);
-    var updatedEl = document.getElementById('pvp-updated');
-    if (updatedEl) updatedEl.textContent = data.updatedAt && !data.sample ? 'Updated ' + timeAgo(data.updatedAt) : '';
-    var pvpBanner = document.getElementById('pvp-banner');
+    var updatedEl = document.getElementById(p + 'pvp-updated');
+    if (updatedEl) updatedEl.textContent = frozen ? 'Final standings' : data.updatedAt && !data.sample ? 'Updated ' + timeAgo(data.updatedAt) : '';
+    var pvpBanner = document.getElementById(p + 'pvp-banner');
     if (pvpBanner && data.sample) {
       pvpBanner.hidden = false;
       pvpBanner.textContent = 'Showing sample data. Real standings appear once the bot has exported its first snapshot.';
@@ -263,7 +268,7 @@
       banner.hidden = false;
       banner.textContent = 'Showing sample data. Real standings appear once the bot has exported its first snapshot.';
     }
-    updated.textContent = data.updatedAt && !data.sample ? 'Updated ' + timeAgo(data.updatedAt) : '';
+    updated.textContent = frozen ? 'Final standings' : data.updatedAt && !data.sample ? 'Updated ' + timeAgo(data.updatedAt) : '';
     renderStats();
     render();
     renderPvp();
@@ -271,26 +276,30 @@
     if (pvpSearch) pvpSearch.addEventListener('input', renderPvp);
   }
 
-  fetch('hiscores.json', { cache: 'no-cache' })
+  fetch(url, { cache: 'no-cache' })
     .then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     })
     .then(show)
     .catch(function () {
+      var message = missing || 'Could not load the standings right now. Try again in a minute.';
       body.textContent = '';
       var row = el('tr');
-      var cell = el('td', 'muted', 'Could not load the standings right now. Try again in a minute.');
+      var cell = el('td', 'muted', message);
       cell.colSpan = 5;
       row.appendChild(cell);
       body.appendChild(row);
       if (pvpBody) {
         pvpBody.textContent = '';
         var pvpRow = el('tr');
-        var pvpCell = el('td', 'muted', 'Could not load the standings right now. Try again in a minute.');
+        var pvpCell = el('td', 'muted', message);
         pvpCell.colSpan = 4;
         pvpRow.appendChild(pvpCell);
         pvpBody.appendChild(pvpRow);
       }
     });
-})();
+}
+
+mountBoards('', 'hiscores.json');
+mountBoards('s1-', 'season1.json', 'The Season 1 standings have not been added yet.');

@@ -308,3 +308,14 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .patch-note h3 { margin: 0 0 8px; font-size: 1.1rem; font-weight: 800; color: var(--label); text-shadow: var(--shadow); }
 .patch-note ul { margin: 0; padding-left: 1.3em; }
 .patch-note li { margin: 6px 0; color: #eef2ff; }
+
+/* ---------- sub-tabs inside a panel (Season 1) ---------- */
+.subtabs { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.subtab {
+  font: inherit; font-weight: 700; color: var(--muted, #b9c6ff); background: transparent; cursor: pointer;
+  padding: 8px 18px; border: 2px solid rgba(223, 231, 255, .35); border-radius: 6px;
+}
+.subtab:hover { color: #fff; border-color: var(--edge, #dfe7ff); }
+.subtab[aria-pressed="true"] { color: #fff; border-color: var(--edge, #dfe7ff); background: rgba(223, 231, 255, .12); }
+.subtab:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+[data-subpanel][hidden] { display: none; }
