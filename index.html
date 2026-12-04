@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=0.87.0">
+  <link rel="stylesheet" href="assets/style.css?v=0.96.0">
 </head>
 <body>
   <header class="hero">
@@ -38,7 +38,7 @@
         <li><strong>Roll.</strong> Spend XP in chat with <code>!rollmateria &lt;colour&gt;</code> to roll for materia, or add a number to roll several at once, like <code>!rollmateria red 5</code>.</li>
         <li><strong>Equip.</strong> <code>!equip</code> your best materia into your weapon and armour slots. <code>!materia</code> shows your screen, ending with your Equipped Materia Value.</li>
         <li><strong>Upgrade.</strong> Merge copies of a materia into its next tier with <code>!upgrade</code>, or <code>!salvage</code> spares back into XP.</li>
-        <li><strong>Fight.</strong> Players can open a boss window with 1,000 Channel Points or 500 Bits. When this window opens, <code>!fight &lt;boss&gt;</code>.</li>
+        <li><strong>Fight.</strong> Redeem <strong>Boss Battle</strong> for 1,000 Channel Points and type the boss you want to fight, like <em>Air Buster</em>. Everyone who hasn't beaten that boss gets 30 seconds to join with <code>!fight</code>. If the person who redeemed it wins, everyone who joined gets their own roll at the same odds as <code>!fight</code>; if they lose, nobody wins &mdash; so cheer them on. This is the only way to fight a boss.</li>
       </ol>
     </section>
 
@@ -78,24 +78,27 @@
 
     <section class="section" id="o-bosses">
       <h2>Boss Fights - Disc 1</h2>
-      <p><code>!fight &lt;boss&gt;</code> &mdash; the bosses go from easiest to hardest, and you fight them in that order.</p>
+      <p>Redeem <strong>Boss Battle</strong> and type the boss's name, then join with <code>!fight</code> &mdash; the bosses go from easiest to hardest, and you fight them in that order.</p>
       <ol class="boss-grid">
         <li class="card boss-card">
           <span class="boss-num">1</span>
           <img src="assets/bosses/guard-scorpion.webp" alt="Guard Scorpion" loading="lazy">
           <h3>Guard Scorpion</h3>
+          <p class="muted">HP <strong>800</strong></p>
           <p class="muted">First win: <strong>60 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">2</span>
           <img src="assets/bosses/air-buster.webp" alt="Air Buster" loading="lazy">
           <h3>Air Buster</h3>
+          <p class="muted">HP <strong>1,200</strong></p>
           <p class="muted">First win: <strong>90 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">3</span>
           <img src="assets/bosses/aps.webp" alt="Aps" loading="lazy">
           <h3>Aps</h3>
+          <p class="muted">HP <strong>1,800</strong></p>
           <p class="muted">First win: <strong>120 XP</strong></p>
           <p class="muted">Drops <strong>Titan Bangle</strong></p>
         </li>
@@ -103,12 +106,14 @@
           <span class="boss-num">4</span>
           <img src="assets/bosses/reno.webp" alt="Reno" loading="lazy">
           <h3>Reno</h3>
+          <p class="muted">HP <strong>1,000</strong></p>
           <p class="muted">First win: <strong>180 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">5</span>
           <img src="assets/bosses/sample-h0512.webp" alt="Sample H0512" loading="lazy">
           <h3>Sample H0512</h3>
+          <p class="muted">HP <strong>1,000</strong></p>
           <p class="muted">First win: <strong>210 XP</strong></p>
           <p class="muted">Drops <strong>Carbon Bangle</strong></p>
         </li>
@@ -116,18 +121,21 @@
           <span class="boss-num">6</span>
           <img src="assets/bosses/gunner.webp" alt="Gunner" loading="lazy">
           <h3>Gunner</h3>
+          <p class="muted">HP <strong>1,000</strong></p>
           <p class="muted">First win: <strong>270 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">7</span>
           <img src="assets/bosses/rufus.webp" alt="Rufus" loading="lazy">
           <h3>Rufus</h3>
+          <p class="muted">HP <strong>500</strong></p>
           <p class="muted">First win: <strong>300 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">8</span>
           <img src="assets/bosses/motor-ball.webp" alt="Motor Ball" loading="lazy">
           <h3>Motor Ball</h3>
+          <p class="muted">HP <strong>2,600</strong></p>
           <p class="muted">First win: <strong>330 XP</strong></p>
           <p class="muted">Drops <strong>Mythril Saber</strong></p>
         </li>
@@ -135,128 +143,140 @@
           <span class="boss-num">9</span>
           <img src="assets/bosses/bottomswell.webp" alt="Bottomswell" loading="lazy">
           <h3>Bottomswell</h3>
+          <p class="muted">HP <strong>2,500</strong></p>
           <p class="muted">First win: <strong>390 XP</strong></p>
-        </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
-          <img src="assets/bosses/jenova-birth.webp" alt="Jenova Birth" loading="lazy">
-          <h3>Jenova Birth</h3>
-          <p class="muted">Needs <strong>320</strong> Materia Value</p>
-          <p class="muted">Drops <strong>Four Slots</strong></p>
-          <p class="muted">Must be beaten to progress</p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">10</span>
-          <img src="assets/bosses/dyne.webp" alt="Dyne" loading="lazy">
-          <h3>Dyne</h3>
-          <p class="muted">First win: <strong>430 XP</strong></p>
+          <img src="assets/bosses/jenova-birth.webp" alt="Jenova Birth" loading="lazy">
+          <h3>Jenova Birth</h3>
+          <p class="muted">HP <strong>4,000</strong></p>
+          <p class="muted">First win: <strong>410 XP</strong></p>
+          <p class="muted">Drops <strong>Four Slots</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">11</span>
-          <img src="assets/bosses/rude.webp" alt="Rude" loading="lazy">
-          <h3>Rude</h3>
-          <p class="muted">First win: <strong>460 XP</strong></p>
+          <img src="assets/bosses/dyne.webp" alt="Dyne" loading="lazy">
+          <h3>Dyne</h3>
+          <p class="muted">HP <strong>1,200</strong></p>
+          <p class="muted">First win: <strong>430 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">12</span>
+          <img src="assets/bosses/rude.webp" alt="Rude" loading="lazy">
+          <h3>Rude</h3>
+          <p class="muted">HP <strong>2,000</strong></p>
+          <p class="muted">First win: <strong>460 XP</strong></p>
+        </li>
+        <li class="card boss-card">
+          <span class="boss-num">13</span>
           <img src="assets/bosses/gi-nattak.webp" alt="Gi Nattak" loading="lazy">
           <h3>Gi Nattak</h3>
+          <p class="muted">HP <strong>5,500</strong></p>
           <p class="muted">First win: <strong>490 XP</strong></p>
           <p class="muted">Drops <strong>Butterfly Edge</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">13</span>
+          <span class="boss-num">14</span>
           <img src="assets/bosses/materia-keeper.webp" alt="Materia Keeper" loading="lazy">
           <h3>Materia Keeper</h3>
+          <p class="muted">HP <strong>8,400</strong></p>
           <p class="muted">First win: <strong>550 XP</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">14</span>
+          <span class="boss-num">15</span>
           <img src="assets/bosses/palmer.webp" alt="Palmer" loading="lazy">
           <h3>Palmer</h3>
+          <p class="muted">HP <strong>6,000</strong></p>
           <p class="muted">First win: <strong>580 XP</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">15</span>
+          <span class="boss-num">16</span>
           <img src="assets/bosses/red-dragon.webp" alt="Red Dragon" loading="lazy">
           <h3>Red Dragon</h3>
+          <p class="muted">HP <strong>6,800</strong></p>
           <p class="muted">First win: <strong>610 XP</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">16</span>
+          <span class="boss-num">17</span>
           <img src="assets/bosses/demons-gate.webp" alt="Demon's Gate" loading="lazy">
           <h3>Demon's Gate</h3>
+          <p class="muted">HP <strong>10,000</strong></p>
           <p class="muted">First win: <strong>640 XP</strong></p>
           <p class="muted">Drops <strong>Diamond Bangle</strong></p>
         </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">18</span>
           <img src="assets/bosses/jenova-life.webp" alt="Jenova Life" loading="lazy">
           <h3>Jenova Life</h3>
-          <p class="muted">Needs <strong>600</strong> Materia Value</p>
-          <p class="muted">The final boss of Disc 1</p>
+          <p class="muted">HP <strong>10,000</strong></p>
+          <p class="muted">First win: <strong>670 XP</strong></p>
         </li>
       </ol>
       <hr class="disc-divider">
       <h2>Boss Fights - Disc 2</h2>
       <ol class="boss-grid">
         <li class="card boss-card">
-          <span class="boss-num">17</span>
+          <span class="boss-num">19</span>
           <img src="assets/bosses/schizo.webp" alt="Schizo" loading="lazy">
           <h3>Schizo</h3>
+          <p class="muted">HP <strong>18,000</strong></p>
           <p class="muted"><strong>70 XP</strong> every win</p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">18</span>
+          <span class="boss-num">20</span>
           <img src="assets/bosses/jenova-death.webp" alt="Jenova Death" loading="lazy">
           <h3>Jenova Death</h3>
+          <p class="muted">HP <strong>25,000</strong></p>
           <p class="muted"><strong>73 XP</strong> every win</p>
           <p class="muted">Drops <strong>Crystal Sword</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">19</span>
+          <span class="boss-num">21</span>
           <img src="assets/bosses/carry-armor.webp" alt="Carry Armor" loading="lazy">
           <h3>Carry Armor</h3>
+          <p class="muted">HP <strong>24,000</strong></p>
           <p class="muted"><strong>79 XP</strong> every win</p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">20</span>
+          <span class="boss-num">22</span>
           <img src="assets/bosses/diamond-weapon.webp" alt="Diamond Weapon" loading="lazy">
           <h3>Diamond Weapon</h3>
           <p class="muted"><strong>82 XP</strong> every win</p>
           <p class="muted">Drops <strong>Crystal Bangle</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">21</span>
+          <span class="boss-num">23</span>
           <img src="assets/bosses/turks.webp" alt="Turks" loading="lazy">
           <h3>Turks</h3>
+          <p class="muted">HP <strong>30,000</strong></p>
           <p class="muted"><strong>85 XP</strong> every win</p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">22</span>
+          <span class="boss-num">24</span>
           <img src="assets/bosses/proud-clod.webp" alt="Proud Clod" loading="lazy">
           <h3>Proud Clod</h3>
+          <p class="muted">HP <strong>60,000</strong></p>
           <p class="muted"><strong>88 XP</strong> every win</p>
           <p class="muted">Drops <strong>Murasame</strong></p>
         </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">25</span>
           <img src="assets/bosses/hojo.webp" alt="Hojo" loading="lazy">
           <h3>Hojo</h3>
-          <p class="muted">Needs <strong>800</strong> Materia Value</p>
-          <p class="muted">A special fight of Disc 2</p>
+          <p class="muted">HP <strong>13,000 / 26,000 / 30,000</strong></p>
+          
         </li>
       </ol>
       <hr class="disc-divider">
       <h2>Boss Fights - Disc 3</h2>
       <ol class="boss-grid">
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">26</span>
           <img src="assets/bosses/ultimate-weapon.webp" alt="Ultimate Weapon" loading="lazy">
           <h3>Ultimate Weapon</h3>
           
           <p class="muted">Drops <strong>Ultima Weapon</strong></p>
-          <p class="muted">The first boss of Disc 3</p>
         </li>
         <li class="card boss-card special">
           <span class="boss-num special-tag">Special</span>
@@ -266,12 +286,12 @@
           <p class="muted">Drops <strong>Precious Watch</strong></p>
           <p class="muted">A Golden Saucer mini game</p>
         </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">27</span>
           <img src="assets/bosses/jenova-synthesis.webp" alt="Jenova Synthesis" loading="lazy">
           <h3>Jenova Synthesis</h3>
-          <p class="muted">Needs <strong>1100</strong> Materia Value</p>
-          <p class="muted">A special fight of Disc 3</p>
+          <p class="muted">HP <strong>60,000</strong></p>
+          
         </li>
       </ol>
     </section>
@@ -288,8 +308,9 @@
           <tr><td><code>!equip</code> / <code>!unequip</code></td><td>Manage your slots (one of each materia can be equipped). <code>!unequip all</code> empties every slot</td></tr>
           <tr><td><code>!equip bestmateria</code></td><td>The lazy option: fills every slot with your highest-value materia (the opposite of <code>!unequip all</code>)</td></tr>
           <tr><td><code>!upgrade</code> / <code>!salvage</code></td><td>Merge copies into the next tier, or break a spare down for XP</td></tr>
-          <tr><td><code>!fight &lt;boss&gt;</code></td><td>Battle a boss when a fight window is open (one attempt each time it's opened)</td></tr>
-          <tr><td><code>!materiagame</code> / <code>!materiagame info</code></td><td>The link to this website, or the list of bosses and whether <code>!fight</code> is open right now</td></tr>
+          <tr><td>Boss Battle <span class="muted">(channel points)</span></td><td>Redeem it for 1,000 Channel Points and type the boss you want to fight. Everyone who hasn't beaten that boss can join with <code>!fight</code> for 30 seconds</td></tr>
+          <tr><td><code>!fight</code></td><td>Join the Boss Battle that is open right now (you have 30 seconds after someone redeems it)</td></tr>
+          <tr><td><code>!materiagame</code> / <code>!materiagame info</code></td><td>The link to this website, or the list of bosses and how fights start</td></tr>
           <tr><td>Battle a Chatter <span class="muted">(channel points)</span></td><td>Redeem it for 1,000 Channel Points and type the exact name of someone who's active in chat: a best-of-three fight, higher Materia Value has the edge but anyone can win</td></tr>
           <tr><td><code>!hide</code> / <code>!unhide</code></td><td>Leave the leaderboard and hiscores page, or come back</td></tr>
           <tr><td><code>!rank</code></td><td>Top of the leaderboard (full table on <a href="#hiscores" data-tab="hiscores">See the Hiscores</a>)</td></tr>
@@ -431,24 +452,27 @@
     </section>
     <section class="guide-section" id="g-bosses">
       <h2>Boss Fights - Disc 1</h2>
-      <p><code>!fight &lt;boss&gt;</code> &mdash; the bosses go from easiest to hardest, and you fight them in that order.</p>
+      <p>Redeem <strong>Boss Battle</strong> and type the boss's name, then join with <code>!fight</code> &mdash; the bosses go from easiest to hardest, and you fight them in that order.</p>
       <ol class="boss-grid">
         <li class="card boss-card">
           <span class="boss-num">1</span>
           <img src="assets/bosses/guard-scorpion.webp" alt="Guard Scorpion" loading="lazy">
           <h3>Guard Scorpion</h3>
+          <p class="muted">HP <strong>800</strong></p>
           <p class="muted">First win: <strong>60 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">2</span>
           <img src="assets/bosses/air-buster.webp" alt="Air Buster" loading="lazy">
           <h3>Air Buster</h3>
+          <p class="muted">HP <strong>1,200</strong></p>
           <p class="muted">First win: <strong>90 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">3</span>
           <img src="assets/bosses/aps.webp" alt="Aps" loading="lazy">
           <h3>Aps</h3>
+          <p class="muted">HP <strong>1,800</strong></p>
           <p class="muted">First win: <strong>120 XP</strong></p>
           <p class="muted">Drops <strong>Titan Bangle</strong></p>
         </li>
@@ -456,12 +480,14 @@
           <span class="boss-num">4</span>
           <img src="assets/bosses/reno.webp" alt="Reno" loading="lazy">
           <h3>Reno</h3>
+          <p class="muted">HP <strong>1,000</strong></p>
           <p class="muted">First win: <strong>180 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">5</span>
           <img src="assets/bosses/sample-h0512.webp" alt="Sample H0512" loading="lazy">
           <h3>Sample H0512</h3>
+          <p class="muted">HP <strong>1,000</strong></p>
           <p class="muted">First win: <strong>210 XP</strong></p>
           <p class="muted">Drops <strong>Carbon Bangle</strong></p>
         </li>
@@ -469,18 +495,21 @@
           <span class="boss-num">6</span>
           <img src="assets/bosses/gunner.webp" alt="Gunner" loading="lazy">
           <h3>Gunner</h3>
+          <p class="muted">HP <strong>1,000</strong></p>
           <p class="muted">First win: <strong>270 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">7</span>
           <img src="assets/bosses/rufus.webp" alt="Rufus" loading="lazy">
           <h3>Rufus</h3>
+          <p class="muted">HP <strong>500</strong></p>
           <p class="muted">First win: <strong>300 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">8</span>
           <img src="assets/bosses/motor-ball.webp" alt="Motor Ball" loading="lazy">
           <h3>Motor Ball</h3>
+          <p class="muted">HP <strong>2,600</strong></p>
           <p class="muted">First win: <strong>330 XP</strong></p>
           <p class="muted">Drops <strong>Mythril Saber</strong></p>
         </li>
@@ -488,128 +517,140 @@
           <span class="boss-num">9</span>
           <img src="assets/bosses/bottomswell.webp" alt="Bottomswell" loading="lazy">
           <h3>Bottomswell</h3>
+          <p class="muted">HP <strong>2,500</strong></p>
           <p class="muted">First win: <strong>390 XP</strong></p>
-        </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
-          <img src="assets/bosses/jenova-birth.webp" alt="Jenova Birth" loading="lazy">
-          <h3>Jenova Birth</h3>
-          <p class="muted">Needs <strong>320</strong> Materia Value</p>
-          <p class="muted">Drops <strong>Four Slots</strong></p>
-          <p class="muted">Must be beaten to progress</p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">10</span>
-          <img src="assets/bosses/dyne.webp" alt="Dyne" loading="lazy">
-          <h3>Dyne</h3>
-          <p class="muted">First win: <strong>430 XP</strong></p>
+          <img src="assets/bosses/jenova-birth.webp" alt="Jenova Birth" loading="lazy">
+          <h3>Jenova Birth</h3>
+          <p class="muted">HP <strong>4,000</strong></p>
+          <p class="muted">First win: <strong>410 XP</strong></p>
+          <p class="muted">Drops <strong>Four Slots</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">11</span>
-          <img src="assets/bosses/rude.webp" alt="Rude" loading="lazy">
-          <h3>Rude</h3>
-          <p class="muted">First win: <strong>460 XP</strong></p>
+          <img src="assets/bosses/dyne.webp" alt="Dyne" loading="lazy">
+          <h3>Dyne</h3>
+          <p class="muted">HP <strong>1,200</strong></p>
+          <p class="muted">First win: <strong>430 XP</strong></p>
         </li>
         <li class="card boss-card">
           <span class="boss-num">12</span>
+          <img src="assets/bosses/rude.webp" alt="Rude" loading="lazy">
+          <h3>Rude</h3>
+          <p class="muted">HP <strong>2,000</strong></p>
+          <p class="muted">First win: <strong>460 XP</strong></p>
+        </li>
+        <li class="card boss-card">
+          <span class="boss-num">13</span>
           <img src="assets/bosses/gi-nattak.webp" alt="Gi Nattak" loading="lazy">
           <h3>Gi Nattak</h3>
+          <p class="muted">HP <strong>5,500</strong></p>
           <p class="muted">First win: <strong>490 XP</strong></p>
           <p class="muted">Drops <strong>Butterfly Edge</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">13</span>
+          <span class="boss-num">14</span>
           <img src="assets/bosses/materia-keeper.webp" alt="Materia Keeper" loading="lazy">
           <h3>Materia Keeper</h3>
+          <p class="muted">HP <strong>8,400</strong></p>
           <p class="muted">First win: <strong>550 XP</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">14</span>
+          <span class="boss-num">15</span>
           <img src="assets/bosses/palmer.webp" alt="Palmer" loading="lazy">
           <h3>Palmer</h3>
+          <p class="muted">HP <strong>6,000</strong></p>
           <p class="muted">First win: <strong>580 XP</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">15</span>
+          <span class="boss-num">16</span>
           <img src="assets/bosses/red-dragon.webp" alt="Red Dragon" loading="lazy">
           <h3>Red Dragon</h3>
+          <p class="muted">HP <strong>6,800</strong></p>
           <p class="muted">First win: <strong>610 XP</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">16</span>
+          <span class="boss-num">17</span>
           <img src="assets/bosses/demons-gate.webp" alt="Demon's Gate" loading="lazy">
           <h3>Demon's Gate</h3>
+          <p class="muted">HP <strong>10,000</strong></p>
           <p class="muted">First win: <strong>640 XP</strong></p>
           <p class="muted">Drops <strong>Diamond Bangle</strong></p>
         </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">18</span>
           <img src="assets/bosses/jenova-life.webp" alt="Jenova Life" loading="lazy">
           <h3>Jenova Life</h3>
-          <p class="muted">Needs <strong>600</strong> Materia Value</p>
-          <p class="muted">The final boss of Disc 1</p>
+          <p class="muted">HP <strong>10,000</strong></p>
+          <p class="muted">First win: <strong>670 XP</strong></p>
         </li>
       </ol>
       <hr class="disc-divider">
       <h2>Boss Fights - Disc 2</h2>
       <ol class="boss-grid">
         <li class="card boss-card">
-          <span class="boss-num">17</span>
+          <span class="boss-num">19</span>
           <img src="assets/bosses/schizo.webp" alt="Schizo" loading="lazy">
           <h3>Schizo</h3>
+          <p class="muted">HP <strong>18,000</strong></p>
           <p class="muted"><strong>70 XP</strong> every win</p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">18</span>
+          <span class="boss-num">20</span>
           <img src="assets/bosses/jenova-death.webp" alt="Jenova Death" loading="lazy">
           <h3>Jenova Death</h3>
+          <p class="muted">HP <strong>25,000</strong></p>
           <p class="muted"><strong>73 XP</strong> every win</p>
           <p class="muted">Drops <strong>Crystal Sword</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">19</span>
+          <span class="boss-num">21</span>
           <img src="assets/bosses/carry-armor.webp" alt="Carry Armor" loading="lazy">
           <h3>Carry Armor</h3>
+          <p class="muted">HP <strong>24,000</strong></p>
           <p class="muted"><strong>79 XP</strong> every win</p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">20</span>
+          <span class="boss-num">22</span>
           <img src="assets/bosses/diamond-weapon.webp" alt="Diamond Weapon" loading="lazy">
           <h3>Diamond Weapon</h3>
           <p class="muted"><strong>82 XP</strong> every win</p>
           <p class="muted">Drops <strong>Crystal Bangle</strong></p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">21</span>
+          <span class="boss-num">23</span>
           <img src="assets/bosses/turks.webp" alt="Turks" loading="lazy">
           <h3>Turks</h3>
+          <p class="muted">HP <strong>30,000</strong></p>
           <p class="muted"><strong>85 XP</strong> every win</p>
         </li>
         <li class="card boss-card">
-          <span class="boss-num">22</span>
+          <span class="boss-num">24</span>
           <img src="assets/bosses/proud-clod.webp" alt="Proud Clod" loading="lazy">
           <h3>Proud Clod</h3>
+          <p class="muted">HP <strong>60,000</strong></p>
           <p class="muted"><strong>88 XP</strong> every win</p>
           <p class="muted">Drops <strong>Murasame</strong></p>
         </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">25</span>
           <img src="assets/bosses/hojo.webp" alt="Hojo" loading="lazy">
           <h3>Hojo</h3>
-          <p class="muted">Needs <strong>800</strong> Materia Value</p>
-          <p class="muted">A special fight of Disc 2</p>
+          <p class="muted">HP <strong>13,000 / 26,000 / 30,000</strong></p>
+          
         </li>
       </ol>
       <hr class="disc-divider">
       <h2>Boss Fights - Disc 3</h2>
       <ol class="boss-grid">
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">26</span>
           <img src="assets/bosses/ultimate-weapon.webp" alt="Ultimate Weapon" loading="lazy">
           <h3>Ultimate Weapon</h3>
           
           <p class="muted">Drops <strong>Ultima Weapon</strong></p>
-          <p class="muted">The first boss of Disc 3</p>
         </li>
         <li class="card boss-card special">
           <span class="boss-num special-tag">Special</span>
@@ -619,20 +660,15 @@
           <p class="muted">Drops <strong>Precious Watch</strong></p>
           <p class="muted">A Golden Saucer mini game</p>
         </li>
-        <li class="card boss-card special">
-          <span class="boss-num special-tag">Special</span>
+        <li class="card boss-card">
+          <span class="boss-num">27</span>
           <img src="assets/bosses/jenova-synthesis.webp" alt="Jenova Synthesis" loading="lazy">
           <h3>Jenova Synthesis</h3>
-          <p class="muted">Needs <strong>1100</strong> Materia Value</p>
-          <p class="muted">A special fight of Disc 3</p>
+          <p class="muted">HP <strong>60,000</strong></p>
+          
         </li>
       </ol>
       <h3 class="special-heading">Special bosses</h3>
-      <p><strong>Jenova Birth</strong> isn't in the fight window. Redeem <strong>Battle Jenova Birth</strong> with 1,000 Channel Points and the battle starts automatically &mdash; a one-on-one, just you, no command needed. You need at least 320 Materia Value &mdash; if you're short, your points are refunded. She comes right after Bottomswell and <strong>must be beaten before you can move on to Dyne</strong>. Beat her and she drops <strong>Four Slots</strong>, a 4-slot armour.</p>
-      <p><strong>Jenova Life</strong> is the final boss of Disc 1. Once you've beaten every boss up to Demon's Gate, redeem <strong>Battle Jenova Life</strong> with 1,000 Channel Points. You need at least 600 Materia Value &mdash; if you're short, or you haven't beaten every boss yet, your points are refunded. The fight plays out live on stream, and it can be lost: if she wins, the points are spent and you can try again after an hour. The streamer approves each challenge before it begins, so it may take a little while &mdash; if it isn't answered, you're refunded.</p>
-      <p><strong>Hojo</strong> is a special fight of Disc 2. Once you've beaten every boss up to Proud Clod, redeem <strong>Battle Hojo</strong> with 2,000 Channel Points. You need at least 800 Materia Value &mdash; if you're short, or you haven't beaten every boss yet, your points are refunded. He changes form as the fight goes on, it plays out live on stream, and it can be lost: if he wins, the points are spent and you can try again after an hour. The streamer approves each challenge before it begins, so it may take a little while &mdash; if it isn't answered, you're refunded.</p>
-      <p><strong>Ultimate Weapon</strong> is the first boss of Disc 3. Once you've beaten Hojo, redeem <strong>Battle Ultimate Weapon</strong> with 1,000 Channel Points and the battle starts automatically &mdash; a one-on-one in chat, no command needed. If you haven't beaten Hojo yet, your points are refunded. It's a three-stage fight and it can be lost: if he wins, the points are spent and you can try again after a minute. Beat him and he drops <strong>Ultima Weapon</strong>, a 8-slot sword &mdash; the best weapon in the game.</p>
-      <p><strong>Jenova Synthesis</strong> is a special fight of Disc 3. Once you've beaten every boss up to Ultimate Weapon (the Chocobo Race isn't required), redeem <strong>Battle Jenova Synthesis</strong> with 1,000 Channel Points. You need at least 1100 Materia Value &mdash; if you're short, or you haven't beaten every boss yet, your points are refunded. She casts Ultima, and you have to survive five rounds of her Absorb, Repeating Slap and Bio2 with a Health Pool of 9999 &mdash; the same for everyone. It plays out live on stream, and it's a hard one: win and she's yours, lose and the points are spent and you can try again after an hour.</p>
       <p>The <strong>Chocobo Race</strong> at the Golden Saucer isn't a fight &mdash; it's a race, and it's open to anyone who has beaten Hojo. Someone redeems <strong>Chocobo Race</strong> with 1,000 Channel Points (they race as the yellow chocobo) and chat joins with <code>!chocobo</code> &mdash; the first four chatters in take the other lanes. There are always six chocobos on the track: Teioh, the dark blue chocobo, always races, and any lane nobody took is filled by a computer racer (Red XIII, Barret, Yuffie and Tifa). When the streamer starts the race it plays out live on stream. Teioh is the favourite and the yellow chocobo, whoever started the race, is next best; everyone else has even odds. The winner takes home <strong>Precious Watch</strong>, an 8-slot armour &mdash; the best armour in the game. If a computer racer wins, nobody does. Already own it? You can't start a race, but you can still join others &mdash; and if you win, nobody takes the Watch home.</p>
     </section>
     <section class="guide-section prose" id="g-drops">
@@ -800,6 +836,17 @@
       <h2>Patch Notes</h2>
       <p class="muted">Changes to the game, newest first.</p>
       <article class="patch-note">
+        <h3><time datetime="2026-12-04">4 December 2026</time></h3>
+        <ul>
+          <li>Added Boss Battle - if the person who redeemed it wins, everyone who joined gets their own chance to win; if they lose, nobody wins, so cheer them on</li>
+          <li>Boss Battle is now the only way to fight a boss - the Unlock Boss Fight window is gone, and !fight just joins the open battle</li>
+          <li>Jenova Birth, Jenova Life, Hojo, Ultimate Weapon and Jenova Synthesis are now normal bosses you fight through Boss Battle</li>
+          <li>Every boss now has its own music, and a defeat theme plays if the claimer loses</li>
+          <li>Boss Battle fights now go both ways - the boss hits back - in an angled arena, and the claimer wields their best weapon (Buster Sword, Mythril Saber, Butterfly Edge, Crystal Sword, Murasame, Ultima Weapon)</li>
+        </ul>
+      </article>
+
+      <article class="patch-note">
         <h3><time datetime="2026-10-23">23 October 2026</time></h3>
         <ul>
           <li>Added Chocobo Mini Game</li>
@@ -901,7 +948,7 @@
     </div>
   </footer>
 
-  <script src="assets/site.js?v=0.87.0"></script>
-  <script src="assets/hiscores.js?v=0.87.0"></script>
+  <script src="assets/site.js?v=0.96.0"></script>
+  <script src="assets/hiscores.js?v=0.96.0"></script>
 </body>
 </html>
