@@ -214,10 +214,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .hiscores tr.top2 .rank { color: #e4ebf8; }
 .hiscores tr.top3 .rank { color: #f0b080; }
 .player { font-weight: 800; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.pet {
-  font-size: .72rem; font-weight: 700; color: var(--yellow); border: 1px solid var(--yellow); background: rgba(2, 7, 51, .6);
-  border-radius: 999px; padding: 1px 8px; text-shadow: none;
-}
 .progress { display: flex; align-items: center; gap: 12px; }
 .pips { display: grid; grid-template-columns: repeat(9, 12px); gap: 4px 3px; }
 .pip { width: 12px; height: 16px; border-radius: 3px; background: rgba(2, 7, 51, .8); border: 1px solid var(--edge-inner); }
@@ -284,7 +280,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .tabs a { padding: 10px 16px 10px 32px; }
   .tabs a[aria-selected="true"]::before { left: 12px; }
   th { white-space: normal; letter-spacing: .02em; font-size: .7rem; }
-  .pet { font-size: .66rem; padding: 0 6px; }
   .progress .count { min-width: 0; }
   th, td { padding: 10px 8px; }
   .hiscores .rank { width: 1%; }

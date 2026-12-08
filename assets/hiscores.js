@@ -139,7 +139,6 @@ function mountBoards(p, url, missing) {
       var nameCell = el('td');
       var player = el('div', 'player');
       player.appendChild(el('span', null, e.name));
-      (e.pets || []).forEach(function (pet) { player.appendChild(el('span', 'pet', pet)); });
       nameCell.appendChild(player);
       if (e.loadout && e.loadout.length) {
         var loadout = el('div', 'loadout');
