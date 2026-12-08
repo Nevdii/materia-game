@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=0.96.0">
+  <link rel="stylesheet" href="assets/style.css?v=0.100.0">
 </head>
 <body>
   <header class="hero">
@@ -36,15 +36,15 @@
       <ol class="steps">
         <li><strong>Watch.</strong> Every minute you're in chat while the stream is live, you earn 1 XP. No typing needed.</li>
         <li><strong>Roll.</strong> Spend XP in chat with <code>!rollmateria &lt;colour&gt;</code> to roll for materia, or add a number to roll several at once, like <code>!rollmateria red 5</code>.</li>
-        <li><strong>Equip.</strong> <code>!equip</code> your best materia into your weapon and armour slots. <code>!materia</code> shows your screen, ending with your Equipped Materia Value.</li>
-        <li><strong>Upgrade.</strong> Merge copies of a materia into its next tier with <code>!upgrade</code>, or <code>!salvage</code> spares back into XP.</li>
+        <li><strong>Equip.</strong> Your best materia are equipped for you after every roll (<code>!equip</code> and <code>!unequip</code> if you want to choose). <code>!materia</code> shows your screen, ending with your Equipped Materia Value.</li>
+        <li><strong>Upgrade.</strong> Materia merge up by themselves: 5 Fire become a Fire2, then 2 Fire2 become a Fire3(m) &mdash; the <strong>(m)</strong> means it's mastered. Every materia works this way. Nothing to type.</li>
         <li><strong>Fight.</strong> Redeem <strong>Boss Battle</strong> for 1,000 Channel Points and type the boss you want to fight, like <em>Air Buster</em>. Everyone who hasn't beaten that boss gets 30 seconds to join with <code>!fight</code>. If the person who redeemed it wins, everyone who joined gets their own roll at the same odds as <code>!fight</code>; if they lose, nobody wins &mdash; so cheer them on. This is the only way to fight a boss.</li>
       </ol>
     </section>
 
     <section class="section">
-      <h2>Four colours of materia</h2>
-      <div class="grid four">
+      <h2>Five colours of materia</h2>
+      <div class="grid five">
         <div class="card color-card purple">
           <div class="gem" aria-hidden="true"></div>
           <h3>Purple <span class="muted">Independent</span></h3>
@@ -65,6 +65,13 @@
           <p class="price">40 XP <span class="muted">per roll</span></p>
           <p>Spells that grow through upgrades - Fire, Ice, Bolt and beyond.</p>
           <code>!rollmateria green</code>
+        </div>
+        <div class="card color-card blue">
+          <div class="gem" aria-hidden="true"></div>
+          <h3>Blue <span class="muted">Support</span></h3>
+          <p class="price">50 XP <span class="muted">per roll</span></p>
+          <p>Linked abilities - All, Counter, Quadra Magic and the rare Added Effect.</p>
+          <code>!rollmateria blue</code>
         </div>
         <div class="card color-card red">
           <div class="gem" aria-hidden="true"></div>
@@ -302,12 +309,11 @@
         <thead><tr><th>Command</th><th>What it does</th></tr></thead>
         <tbody>
           <tr><td><code>!xp</code></td><td>Your XP and what each colour costs to roll</td></tr>
-          <tr><td><code>!rollmateria &lt;colour&gt;</code></td><td>Roll purple, yellow, green or red</td></tr>
+          <tr><td><code>!rollmateria &lt;colour&gt;</code></td><td>Roll purple, yellow, green, blue or red</td></tr>
           <tr><td><code>!rollmateria &lt;colour&gt; &lt;number&gt;</code></td><td>Roll several at once, e.g. <code>!rollmateria red 5</code> (up to 10 per command; you need the XP for all of them)</td></tr>
           <tr><td><code>!materia</code></td><td>Your full screen: equipment, spare materia, Equipped Materia Value, pets</td></tr>
           <tr><td><code>!equip</code> / <code>!unequip</code></td><td>Manage your slots (one of each materia can be equipped). <code>!unequip all</code> empties every slot</td></tr>
-          <tr><td><code>!equip bestmateria</code></td><td>The lazy option: fills every slot with your highest-value materia (the opposite of <code>!unequip all</code>)</td></tr>
-          <tr><td><code>!upgrade</code> / <code>!salvage</code></td><td>Merge copies into the next tier, or break a spare down for XP</td></tr>
+          <tr><td><code>!equip bestmateria</code></td><td>Fills every slot with your highest-value materia (the opposite of <code>!unequip all</code>). This already happens by itself after every roll</td></tr>
           <tr><td>Boss Battle <span class="muted">(channel points)</span></td><td>Redeem it for 1,000 Channel Points and type the boss you want to fight. Everyone who hasn't beaten that boss can join with <code>!fight</code> for 30 seconds</td></tr>
           <tr><td><code>!fight</code></td><td>Join the Boss Battle that is open right now (you have 30 seconds after someone redeems it)</td></tr>
           <tr><td><code>!materiagame</code> / <code>!materiagame info</code></td><td>The link to this website, or the list of bosses and how fights start</td></tr>
@@ -316,7 +322,7 @@
           <tr><td><code>!rank</code></td><td>Top of the leaderboard (full table on <a href="#hiscores" data-tab="hiscores">See the Hiscores</a>)</td></tr>
         </tbody>
       </table></div>
-      <p class="muted"><code>!materia</code>, <code>!equip</code>, <code>!unequip</code>, <code>!upgrade</code> and <code>!salvage</code> are <strong>locked</strong> most of the time to keep chat readable &mdash; the streamer opens them with <code>!unlock</code> now and then. Everything else, including rolling, is always on.</p>
+      <p class="muted"><code>!materia</code>, <code>!equip</code> and <code>!unequip</code> are <strong>locked</strong> most of the time to keep chat readable &mdash; the streamer opens them with <code>!unlock</code> now and then. Everything else, including rolling, is always on.</p>
       <p class="muted">The exact values of every materia, upgrades and bosses are in <a href="#guide" data-tab="guide">Read the Guide</a>.</p>
     </section>
   </section>
@@ -325,7 +331,6 @@
     <nav class="chips" aria-label="Jump to a section">
         <button type="button" class="chip" data-scroll="g-materia">Materia</button>
         <button type="button" class="chip" data-scroll="g-upgrade">Upgrading</button>
-        <button type="button" class="chip" data-scroll="g-salvage">Salvaging</button>
         <button type="button" class="chip" data-scroll="g-equip">Equipping</button>
         <button type="button" class="chip" data-scroll="g-pets">Pets</button>
         <button type="button" class="chip" data-scroll="g-bosses">Boss fights</button>
@@ -333,7 +338,7 @@
     </nav>
     <section class="guide-section" id="g-materia">
       <h2>Materia</h2>
-      <p class="muted">Roll with <code>!rollmateria &lt;colour&gt;</code>. <strong>Value</strong> is what a materia adds toward beating a boss; <strong>rarity</strong> is how hard it is to roll. Deathblow is the odd one out: like in the real game it's unreliable, so its value is rolled fresh between 0 and 90 every fight.</p>
+      <p class="muted">Roll with <code>!rollmateria &lt;colour&gt;</code>. <strong>Value</strong> is what a materia adds toward beating a boss; <strong>rarity</strong> is how hard it is to roll. This table is only what you can <em>roll</em> - every one of these then grows through its own upgrade chain, see below.</p>
       <div class="materia-group purple">
         <h3><span class="gem" aria-hidden="true"></span>Purple (Independent) - 10 XP per roll</h3>
         <div class="table-wrap"><table>
@@ -341,12 +346,21 @@
           <tbody>
 <tr><td>Chocobo Lure</td><td>Rare</td><td class="num">35</td></tr>
 <tr><td>HP Plus</td><td>Common</td><td class="num">10</td></tr>
-<tr><td>Luck Plus</td><td>Uncommon</td><td class="num">20</td></tr>
-<tr><td>MP Plus</td><td>Uncommon</td><td class="num">20</td></tr>
-<tr><td>Speed Plus</td><td>Uncommon</td><td class="num">20</td></tr>
-<tr><td>Counter Attack</td><td>Uncommon</td><td class="num">20</td></tr>
 <tr><td>Cover</td><td>Common</td><td class="num">10</td></tr>
 <tr><td>Long Range</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Enemy Away</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Enemy Lure</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Underwater</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>MP Plus</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Magic Plus</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Speed Plus</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Counter Attack</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Pre-Emptive</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>HP&lt;&gt;MP</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>EXP Plus</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Gil Plus</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Mega-All</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Luck Plus</td><td>Uncommon</td><td class="num">20</td></tr>
           </tbody>
         </table></div>
       </div>
@@ -355,11 +369,19 @@
         <div class="table-wrap"><table>
           <thead><tr><th>Materia</th><th>Rarity</th><th class="num">Value</th></tr></thead>
           <tbody>
-<tr><td>Sense</td><td>Common</td><td class="num">20</td></tr>
 <tr><td>Steal</td><td>Common</td><td class="num">20</td></tr>
-<tr><td>Deathblow</td><td>Uncommon</td><td class="num">0-90</td></tr>
-<tr><td>Enemy Skill</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Sense</td><td>Common</td><td class="num">20</td></tr>
+<tr><td>Deathblow</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Manipulate</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Throw</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Morph</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Mime</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Slash-All</td><td>Epic</td><td class="num">55</td></tr>
 <tr><td>Double Cut</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>W-Magic</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>W-Item</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>W-Summon</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Enemy Skill</td><td>Epic</td><td class="num">55</td></tr>
 <tr><td>Master Command</td><td>Legendary</td><td class="num">80</td></tr>
           </tbody>
         </table></div>
@@ -373,11 +395,45 @@
 <tr><td>Ice</td><td>Common</td><td class="num">10</td></tr>
 <tr><td>Bolt</td><td>Common</td><td class="num">10</td></tr>
 <tr><td>Quake</td><td>Common</td><td class="num">10</td></tr>
-<tr><td>Comet</td><td>Rare</td><td class="num">35</td></tr>
-<tr><td>Demi</td><td>Uncommon</td><td class="num">20</td></tr>
 <tr><td>Bio</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Demi</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Comet</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Cure</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Barrier</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Poisona</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Sleepel</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Confu</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Mini</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Escape</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>Haste</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>DeBarrier</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Freeze</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Life</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Full Cure</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Shield</td><td>Epic</td><td class="num">55</td></tr>
 <tr><td>Ultima</td><td>Legendary</td><td class="num">80</td></tr>
 <tr><td>Master Magic</td><td>Legendary</td><td class="num">80</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="materia-group blue">
+        <h3><span class="gem" aria-hidden="true"></span>Blue (Support) - 50 XP per roll</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Materia</th><th>Rarity</th><th class="num">Value</th></tr></thead>
+          <tbody>
+<tr><td>HP Absorb</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>MP Absorb</td><td>Common</td><td class="num">10</td></tr>
+<tr><td>All</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Elemental</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Counter</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>Added Cut</td><td>Uncommon</td><td class="num">20</td></tr>
+<tr><td>MP Turbo</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Steal-as-Well</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Sneak Attack</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Final Attack</td><td>Rare</td><td class="num">35</td></tr>
+<tr><td>Quadra Magic</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Magic Counter</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Added Effect</td><td>Legendary</td><td class="num">80</td></tr>
           </tbody>
         </table></div>
       </div>
@@ -389,57 +445,151 @@
 <tr><td>Choco/Mog</td><td>Uncommon</td><td class="num">20</td></tr>
 <tr><td>Shiva</td><td>Rare</td><td class="num">35</td></tr>
 <tr><td>Ifrit</td><td>Rare</td><td class="num">35</td></tr>
-<tr><td>Ramuh</td><td>Epic</td><td class="num">60</td></tr>
-<tr><td>Titan</td><td>Epic</td><td class="num">60</td></tr>
-<tr><td>Leviathan</td><td>Epic</td><td class="num">60</td></tr>
-<tr><td>Kjata</td><td>Epic</td><td class="num">60</td></tr>
-<tr><td>Phoenix</td><td>Epic</td><td class="num">60</td></tr>
-<tr><td>Odin</td><td>Legendary</td><td class="num">85</td></tr>
-<tr><td>Bahamut</td><td>Legendary</td><td class="num">85</td></tr>
-<tr><td>Knights of the Round</td><td>Insane</td><td class="num">150</td></tr>
+<tr><td>Ramuh</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Titan</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Leviathan</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Kjata</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Phoenix</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Hades</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Typhoon</td><td>Epic</td><td class="num">55</td></tr>
+<tr><td>Odin</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Bahamut</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Alexander</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Neo Bahamut</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Bahamut ZERO</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Master Summon</td><td>Legendary</td><td class="num">80</td></tr>
+<tr><td>Knights of the Round</td><td>Insane</td><td class="num">110</td></tr>
           </tbody>
         </table></div>
       </div>
     </section>
     <section class="guide-section" id="g-upgrade">
       <h2>Upgrading materia</h2>
-      <p><code>!upgrade &lt;materia&gt;</code> merges copies of a materia into one copy of its next tier. The upgraded tiers can't be rolled directly - merging is the only way to get them. Most steps need 5 of the tier before it; the last step of a spell line (Fire2 → Fire3 and so on) only needs 2, and Comet and Double Cut only need 3. So reaching Fire3 takes 10 Fire in total.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Upgrade path</th><th class="num">Start value</th><th class="num">Middle value</th><th class="num">End value</th></tr></thead>
-        <tbody>
-<tr><td>Fire → Fire2 → Fire3</td><td class="num">10</td><td class="num">50</td><td class="num">70</td></tr>
-<tr><td>Ice → Ice2 → Ice3</td><td class="num">10</td><td class="num">50</td><td class="num">70</td></tr>
-<tr><td>Bolt → Bolt2 → Bolt3</td><td class="num">10</td><td class="num">50</td><td class="num">70</td></tr>
-<tr><td>Quake → Quake2 → Quake3</td><td class="num">10</td><td class="num">50</td><td class="num">70</td></tr>
-<tr><td>Comet → Comet2</td><td class="num">35</td><td class="num">-</td><td class="num">80</td></tr>
-<tr><td>Demi → Demi2 → Demi3</td><td class="num">20</td><td class="num">50</td><td class="num">80</td></tr>
-<tr><td>Bio → Bio2 → Bio3</td><td class="num">20</td><td class="num">60</td><td class="num">80</td></tr>
-<tr><td>Steal → Mug</td><td class="num">20</td><td class="num">-</td><td class="num">55</td></tr>
-<tr><td>Double Cut → 4x Cut</td><td class="num">55</td><td class="num">-</td><td class="num">80</td></tr>
-<tr><td>HP Plus → HP Max</td><td class="num">10</td><td class="num">-</td><td class="num">55</td></tr>
-<tr><td>Luck Plus → Luck Max</td><td class="num">20</td><td class="num">-</td><td class="num">55</td></tr>
-<tr><td>MP Plus → MP Max</td><td class="num">20</td><td class="num">-</td><td class="num">55</td></tr>
-<tr><td>Speed Plus → Speed Max</td><td class="num">20</td><td class="num">-</td><td class="num">55</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-    <section class="guide-section prose" id="g-salvage">
-      <h2>Salvaging materia</h2>
-<p><code>!salvage &lt;materia&gt;</code> breaks down <strong>one spare copy</strong> of a materia for XP, for clearing out duplicates you don't need. You get <strong>1/3 of its XP value, rounded down</strong>. A materia's XP value is what its color costs to roll:</p>
-<div class="table-wrap"><table>
-<thead><tr><th>Color</th><th>Roll cost</th><th>Salvage returns</th></tr></thead>
-<tbody>
-<tr><td>Purple</td><td>10 XP</td><td>3 XP</td></tr>
-<tr><td>Yellow</td><td>30 XP</td><td>10 XP</td></tr>
-<tr><td>Green</td><td>40 XP</td><td>13 XP</td></tr>
-<tr><td>Red</td><td>100 XP</td><td>33 XP</td></tr>
-</tbody>
-</table></div>
-<p>So <code>!salvage Ifrit</code> (Red) returns 33 XP. An upgrade-only tier (Fire2, HP Max, Mug, ...) is worth as many copies of the tier it's merged from as it took to make it - so Fire2 (5 Fire) returns 66 XP and Fire3 (2 Fire2) returns 133. Only copies that aren't in a loadout slot can be salvaged; it never un-equips anything (<code>!unequip</code> first if you want to break down an equipped one). Each name breaks down one copy, so to salvage several in one command separate them with commas and repeat a name for each copy: <code>!salvage Bolt, Bolt, Fire</code> salvages two Bolt and one Fire (up to 20 per command) and answers with a single summary line. For several copies of one materia just add a number: <code>!salvage Bolt 4</code> salvages four spare Bolt (<code>!salvage Bolt x4</code> works too). A number that finishes a materia's name wins - <code>!salvage Bolt 3</code> is one Bolt3 - so use the <code>x</code> form (<code>!salvage Bolt x3</code>) for a quantity; anything it can't do (no spare copy, not a materia) is listed as skipped while the rest still goes through.</p>
+      <p>Every materia merges into its next stage <strong>by itself</strong> - there is no command. The moment you own enough copies they are used up and one copy of the next stage appears (and your best materia are re-equipped for you). The last stage of a chain is <strong>mastered</strong> and carries an <strong>(m)</strong>: Fire3(m), Sense(m), HP Plus(m), Bahamut(m). Later stages can't be rolled directly - merging is the only way to get them.</p>
+      <p>Chains follow the real game's levels, so a spell has two or three stages, a command or support materia usually two, and the Plus materia and every summon five. <strong>Copies per merge</strong> lists each step in order: <em>5, 2</em> means 5 Fire make a Fire2 and 2 Fire2 make a Fire3(m). <strong>Expected XP</strong> is what rolling all the base copies would cost on average - the harder the road, the more the mastered materia is worth in a fight.</p>
+      <div class="materia-group purple">
+        <h3><span class="gem" aria-hidden="true"></span>Purple (Independent)</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Upgrade path</th><th>Copies per merge</th><th class="num">Value per stage</th><th class="num">Base copies to master</th><th class="num">Expected XP</th></tr></thead>
+          <tbody>
+<tr><td>HP Plus → HP Plus(2) → HP Plus(3) → HP Plus(4) → HP Plus(m)</td><td>5, 4, 2, 2</td><td class="num">10 → 30 → 55 → 70 → 85</td><td class="num">80</td><td class="num">~10,058</td></tr>
+<tr><td>Cover → Cover(2) → Cover(3) → Cover(4) → Cover(m)</td><td>5, 2, 2, 2</td><td class="num">10 → 35 → 50 → 65 → 80</td><td class="num">40</td><td class="num">~7,388</td></tr>
+<tr><td>Long Range → Long Range(m)</td><td>8</td><td class="num">10 → 50</td><td class="num">8</td><td class="num">~2,150</td></tr>
+<tr><td>Enemy Away → Enemy Away(2) → Enemy Away(m)</td><td>5, 5</td><td class="num">10 → 50 → 85</td><td class="num">25</td><td class="num">~9,645</td></tr>
+<tr><td>Enemy Lure → Enemy Lure(2) → Enemy Lure(m)</td><td>6, 3</td><td class="num">10 → 60 → 85</td><td class="num">18</td><td class="num">~9,785</td></tr>
+<tr><td>MP Plus → MP Plus(2) → MP Plus(3) → MP Plus(4) → MP Plus(m)</td><td>6, 3, 3, 2</td><td class="num">20 → 25 → 45 → 70 → 85</td><td class="num">108</td><td class="num">~9,494</td></tr>
+<tr><td>Magic Plus → Magic Plus(2) → Magic Plus(3) → Magic Plus(4) → Magic Plus(m)</td><td>6, 4, 2, 2</td><td class="num">20 → 30 → 55 → 70 → 85</td><td class="num">96</td><td class="num">~10,127</td></tr>
+<tr><td>Speed Plus → Speed Plus(2) → Speed Plus(3) → Speed Plus(4) → Speed Plus(m)</td><td>5, 4, 4, 2</td><td class="num">20 → 30 → 55 → 85 → 95</td><td class="num">160</td><td class="num">~20,254</td></tr>
+<tr><td>Counter Attack → Counter Attack(2) → Counter Attack(3) → Counter Attack(4) → Counter Attack(m)</td><td>5, 3, 3, 3</td><td class="num">20 → 30 → 55 → 75 → 95</td><td class="num">135</td><td class="num">~20,507</td></tr>
+<tr><td>Pre-Emptive → Pre-Emptive(2) → Pre-Emptive(3) → Pre-Emptive(4) → Pre-Emptive(m)</td><td>5, 3, 3, 2</td><td class="num">20 → 35 → 55 → 80 → 90</td><td class="num">90</td><td class="num">~16,406</td></tr>
+<tr><td>HP&lt;&gt;MP → HP&lt;&gt;MP(m)</td><td>8</td><td class="num">20 → 45</td><td class="num">8</td><td class="num">~1,750</td></tr>
+<tr><td>Chocobo Lure → Chocobo Lure(2) → Chocobo Lure(3) → Chocobo Lure(m)</td><td>6, 4, 2</td><td class="num">35 → 40 → 60 → 75</td><td class="num">48</td><td class="num">~5,959</td></tr>
+<tr><td>EXP Plus → EXP Plus(2) → EXP Plus(m)</td><td>6, 6</td><td class="num">35 → 40 → 70</td><td class="num">36</td><td class="num">~4,875</td></tr>
+<tr><td>Gil Plus → Gil Plus(2) → Gil Plus(m)</td><td>6, 6</td><td class="num">35 → 40 → 70</td><td class="num">36</td><td class="num">~5,318</td></tr>
+<tr><td>Mega-All → Mega-All(2) → Mega-All(3) → Mega-All(4) → Mega-All(m)</td><td>5, 5, 4, 2</td><td class="num">35 → 40 → 65 → 90 → 105</td><td class="num">200</td><td class="num">~32,233</td></tr>
+<tr><td>Luck Plus → Luck Plus(2) → Luck Plus(3) → Luck Plus(4) → Luck Plus(m)</td><td>4, 4, 2, 2</td><td class="num">20 → 40 → 70 → 85 → 95</td><td class="num">64</td><td class="num">~19,200</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="materia-group yellow">
+        <h3><span class="gem" aria-hidden="true"></span>Yellow (Command)</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Upgrade path</th><th>Copies per merge</th><th class="num">Value per stage</th><th class="num">Base copies to master</th><th class="num">Expected XP</th></tr></thead>
+          <tbody>
+<tr><td>Steal → Mug → Mug(m)</td><td>6, 6</td><td class="num">20 → 25 → 60</td><td class="num">36</td><td class="num">~3,004</td></tr>
+<tr><td>Sense → Sense(m)</td><td>8</td><td class="num">20 → 30</td><td class="num">8</td><td class="num">~689</td></tr>
+<tr><td>Deathblow → Deathblow(m)</td><td>4</td><td class="num">80 → 85</td><td class="num">4</td><td class="num">~8,749</td></tr>
+<tr><td>Manipulate → Manipulate(m)</td><td>8</td><td class="num">20 → 70</td><td class="num">8</td><td class="num">~4,768</td></tr>
+<tr><td>Throw → Coin → Coin(m)</td><td>6, 3</td><td class="num">20 → 65 → 85</td><td class="num">18</td><td class="num">~11,442</td></tr>
+<tr><td>Morph → Morph(m)</td><td>8</td><td class="num">35 → 80</td><td class="num">8</td><td class="num">~8,949</td></tr>
+<tr><td>Mime → Mime(m)</td><td>8</td><td class="num">35 → 80</td><td class="num">8</td><td class="num">~9,237</td></tr>
+<tr><td>Slash-All → Flash → Flash(m)</td><td>5, 4</td><td class="num">55 → 80 → 100</td><td class="num">20</td><td class="num">~29,575</td></tr>
+<tr><td>Double Cut → 4x Cut → 4x Cut(m)</td><td>5, 4</td><td class="num">55 → 80 → 100</td><td class="num">20</td><td class="num">~30,205</td></tr>
+<tr><td>W-Magic → W-Magic(m)</td><td>8</td><td class="num">55 → 85</td><td class="num">8</td><td class="num">~12,339</td></tr>
+<tr><td>W-Item → W-Item(m)</td><td>8</td><td class="num">55 → 85</td><td class="num">8</td><td class="num">~12,601</td></tr>
+<tr><td>W-Summon → W-Summon(m)</td><td>8</td><td class="num">55 → 90</td><td class="num">8</td><td class="num">~12,870</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="materia-group green">
+        <h3><span class="gem" aria-hidden="true"></span>Green (Magic)</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Upgrade path</th><th>Copies per merge</th><th class="num">Value per stage</th><th class="num">Base copies to master</th><th class="num">Expected XP</th></tr></thead>
+          <tbody>
+<tr><td>Fire → Fire2 → Fire3(m)</td><td>5, 2</td><td class="num">10 → 50 → 65</td><td class="num">10</td><td class="num">~4,224</td></tr>
+<tr><td>Ice → Ice2 → Ice3(m)</td><td>5, 2</td><td class="num">10 → 55 → 70</td><td class="num">10</td><td class="num">~4,542</td></tr>
+<tr><td>Bolt → Bolt2 → Bolt3(m)</td><td>5, 2</td><td class="num">10 → 55 → 70</td><td class="num">10</td><td class="num">~4,871</td></tr>
+<tr><td>Quake → Quake2 → Quake3(m)</td><td>5, 2</td><td class="num">10 → 55 → 70</td><td class="num">10</td><td class="num">~5,212</td></tr>
+<tr><td>Bio → Bio2 → Bio3(m)</td><td>5, 2</td><td class="num">20 → 70 → 85</td><td class="num">10</td><td class="num">~9,352</td></tr>
+<tr><td>Demi → Demi2 → Demi3(m)</td><td>5, 2</td><td class="num">20 → 70 → 85</td><td class="num">10</td><td class="num">~9,844</td></tr>
+<tr><td>Comet → Comet2(m)</td><td>3</td><td class="num">35 → 70</td><td class="num">3</td><td class="num">~5,071</td></tr>
+<tr><td>Cure → Cure2 → Regen → Cure3(m)</td><td>2, 2, 2</td><td class="num">20 → 50 → 65 → 80</td><td class="num">8</td><td class="num">~8,290</td></tr>
+<tr><td>Barrier → MBarrier → Reflect → Wall(m)</td><td>2, 2, 2</td><td class="num">20 → 50 → 65 → 80</td><td class="num">8</td><td class="num">~8,726</td></tr>
+<tr><td>Poisona → Esuna → Resist(m)</td><td>5, 4</td><td class="num">10 → 55 → 85</td><td class="num">20</td><td class="num">~11,123</td></tr>
+<tr><td>Sleepel → Silence(m)</td><td>6</td><td class="num">10 → 60</td><td class="num">6</td><td class="num">~3,551</td></tr>
+<tr><td>Confu → Berserk(m)</td><td>8</td><td class="num">10 → 70</td><td class="num">8</td><td class="num">~5,026</td></tr>
+<tr><td>Mini → Toad(m)</td><td>8</td><td class="num">10 → 70</td><td class="num">8</td><td class="num">~5,320</td></tr>
+<tr><td>Escape → Remove(m)</td><td>8</td><td class="num">10 → 70</td><td class="num">8</td><td class="num">~5,615</td></tr>
+<tr><td>Haste → Slow → Stop(m)</td><td>4, 2</td><td class="num">20 → 70 → 80</td><td class="num">8</td><td class="num">~9,185</td></tr>
+<tr><td>DeBarrier → DeSpell → Death(m)</td><td>3, 2</td><td class="num">35 → 70 → 85</td><td class="num">6</td><td class="num">~10,401</td></tr>
+<tr><td>Freeze → Break → Tornado → Flare(m)</td><td>2, 2, 2</td><td class="num">35 → 60 → 75 → 90</td><td class="num">8</td><td class="num">~14,224</td></tr>
+<tr><td>Life → Life2(m)</td><td>6</td><td class="num">35 → 85</td><td class="num">6</td><td class="num">~10,941</td></tr>
+<tr><td>Full Cure → Full Cure(m)</td><td>8</td><td class="num">55 → 95</td><td class="num">8</td><td class="num">~19,612</td></tr>
+<tr><td>Shield → Shield(m)</td><td>8</td><td class="num">55 → 95</td><td class="num">8</td><td class="num">~19,944</td></tr>
+<tr><td>Ultima → Ultima(m)</td><td>6</td><td class="num">80 → 95</td><td class="num">6</td><td class="num">~21,818</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="materia-group blue">
+        <h3><span class="gem" aria-hidden="true"></span>Blue (Support)</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Upgrade path</th><th>Copies per merge</th><th class="num">Value per stage</th><th class="num">Base copies to master</th><th class="num">Expected XP</th></tr></thead>
+          <tbody>
+<tr><td>HP Absorb → HP Absorb(m)</td><td>8</td><td class="num">10 → 35</td><td class="num">8</td><td class="num">~1,063</td></tr>
+<tr><td>MP Absorb → MP Absorb(m)</td><td>8</td><td class="num">10 → 35</td><td class="num">8</td><td class="num">~1,077</td></tr>
+<tr><td>All → All(2) → All(3) → All(4) → All(m)</td><td>2, 2, 2, 2</td><td class="num">20 → 55 → 70 → 85 → 95</td><td class="num">16</td><td class="num">~21,660</td></tr>
+<tr><td>Elemental → Elemental(2) → Elemental(3) → Elemental(m)</td><td>3, 2, 2</td><td class="num">20 → 65 → 80 → 90</td><td class="num">12</td><td class="num">~16,951</td></tr>
+<tr><td>Counter → Counter(2) → Counter(3) → Counter(4) → Counter(m)</td><td>2, 2, 2, 2</td><td class="num">20 → 60 → 75 → 85 → 100</td><td class="num">16</td><td class="num">~23,584</td></tr>
+<tr><td>Added Cut → Added Cut(m)</td><td>8</td><td class="num">20 → 85</td><td class="num">8</td><td class="num">~12,305</td></tr>
+<tr><td>MP Turbo → MP Turbo(2) → MP Turbo(3) → MP Turbo(4) → MP Turbo(m)</td><td>2, 2, 2, 2</td><td class="num">35 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~39,821</td></tr>
+<tr><td>Steal-as-Well → Steal-as-Well(m)</td><td>8</td><td class="num">35 → 95</td><td class="num">8</td><td class="num">~20,334</td></tr>
+<tr><td>Sneak Attack → Sneak Attack(2) → Sneak Attack(3) → Sneak Attack(4) → Sneak Attack(m)</td><td>2, 2, 2, 2</td><td class="num">35 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~41,534</td></tr>
+<tr><td>Final Attack → Final Attack(2) → Final Attack(3) → Final Attack(4) → Final Attack(m)</td><td>2, 2, 2, 2</td><td class="num">35 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,417</td></tr>
+<tr><td>Quadra Magic → Quadra Magic(2) → Quadra Magic(3) → Quadra Magic(4) → Quadra Magic(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 80 → 90 → 100 → 115</td><td class="num">16</td><td class="num">~58,084</td></tr>
+<tr><td>Magic Counter → Magic Counter(2) → Magic Counter(3) → Magic Counter(4) → Magic Counter(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 80 → 90 → 100 → 115</td><td class="num">16</td><td class="num">~58,902</td></tr>
+<tr><td>Added Effect → Added Effect(m)</td><td>8</td><td class="num">80 → 110</td><td class="num">8</td><td class="num">~48,000</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="materia-group red">
+        <h3><span class="gem" aria-hidden="true"></span>Red (Summon)</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Upgrade path</th><th>Copies per merge</th><th class="num">Value per stage</th><th class="num">Base copies to master</th><th class="num">Expected XP</th></tr></thead>
+          <tbody>
+<tr><td>Choco/Mog → Choco/Mog(2) → Choco/Mog(3) → Choco/Mog(4) → Choco/Mog(m)</td><td>3, 2, 2, 2</td><td class="num">20 → 30 → 45 → 60 → 75</td><td class="num">24</td><td class="num">~6,417</td></tr>
+<tr><td>Shiva → Shiva(2) → Shiva(3) → Shiva(4) → Shiva(m)</td><td>2, 2, 2, 2</td><td class="num">35 → 40 → 55 → 70 → 85</td><td class="num">16</td><td class="num">~10,323</td></tr>
+<tr><td>Ifrit → Ifrit(2) → Ifrit(3) → Ifrit(4) → Ifrit(m)</td><td>2, 2, 2, 2</td><td class="num">35 → 40 → 55 → 70 → 85</td><td class="num">16</td><td class="num">~10,323</td></tr>
+<tr><td>Ramuh → Ramuh(2) → Ramuh(3) → Ramuh(4) → Ramuh(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Titan → Titan(2) → Titan(3) → Titan(4) → Titan(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Leviathan → Leviathan(2) → Leviathan(3) → Leviathan(4) → Leviathan(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Kjata → Kjata(2) → Kjata(3) → Kjata(4) → Kjata(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Phoenix → Phoenix(2) → Phoenix(3) → Phoenix(4) → Phoenix(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Hades → Hades(2) → Hades(3) → Hades(4) → Hades(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Typhoon → Typhoon(2) → Typhoon(3) → Typhoon(4) → Typhoon(m)</td><td>2, 2, 2, 2</td><td class="num">55 → 70 → 85 → 95 → 105</td><td class="num">16</td><td class="num">~42,105</td></tr>
+<tr><td>Odin → Odin(2) → Odin(3) → Odin(4) → Odin(m)</td><td>2, 2, 2, 2</td><td class="num">80 → 100 → 110 → 120 → 135</td><td class="num">16</td><td class="num">~200,000</td></tr>
+<tr><td>Bahamut → Bahamut(2) → Bahamut(3) → Bahamut(4) → Bahamut(m)</td><td>2, 2, 2, 2</td><td class="num">80 → 100 → 110 → 120 → 135</td><td class="num">16</td><td class="num">~200,000</td></tr>
+<tr><td>Alexander → Alexander(2) → Alexander(3) → Alexander(4) → Alexander(m)</td><td>2, 2, 2, 2</td><td class="num">80 → 100 → 110 → 120 → 135</td><td class="num">16</td><td class="num">~200,000</td></tr>
+<tr><td>Neo Bahamut → Neo Bahamut(2) → Neo Bahamut(3) → Neo Bahamut(4) → Neo Bahamut(m)</td><td>2, 2, 2, 2</td><td class="num">80 → 100 → 110 → 120 → 135</td><td class="num">16</td><td class="num">~200,000</td></tr>
+<tr><td>Bahamut ZERO → Bahamut ZERO(2) → Bahamut ZERO(3) → Bahamut ZERO(4) → Bahamut ZERO(m)</td><td>2, 2, 2, 2</td><td class="num">80 → 100 → 110 → 120 → 135</td><td class="num">16</td><td class="num">~200,000</td></tr>
+<tr><td>Knights of the Round → Knights of the Round(2) → Knights of the Round(3) → Knights of the Round(4) → Knights of the Round(m)</td><td>2, 2, 2, 2</td><td class="num">110 → 120 → 135 → 145 → 150</td><td class="num">16</td><td class="num">~800,000</td></tr>
+          </tbody>
+        </table></div>
+      </div>
     </section>
     <section class="guide-section prose" id="g-equip">
       <h2>Equipping materia</h2>
-<p>Materia aren't consumed when equipped — same as the actual game, they're just slotted in. Each slot holds one materia, and <strong>only one copy of each materia can be equipped at a time</strong>: you can wear one Bolt, one Bolt2 and one Bolt3 together, or one Ifrit and one Shiva, but never two Ifrits. Spare copies stay in your inventory for upgrading and salvaging. If you try to equip a duplicate, the bot tells you it's already equipped.</p>
+<p>Materia aren't consumed when equipped — same as the actual game, they're just slotted in. Each slot holds one materia, and <strong>only one copy of each materia can be equipped at a time</strong>: you can wear one Bolt, one Bolt2 and one Bolt3 together, or one Ifrit and one Shiva, but never two Ifrits. Spare copies stay in your inventory (spells use them up when they merge). If you try to equip a duplicate, the bot tells you it's already equipped.</p>
+<p><strong>You don't have to equip anything yourself:</strong> after every roll the bot re-equips your best materia exactly as <code>!equip bestmateria</code> would (highest value first, one of each), so a new pull or a fresh merge is in a slot straight away. <code>!equip</code> and <code>!unequip</code> still work, but a roll refills your slots with the best again.</p>
 <p><code>!equip</code> fills the next open slot automatically — you don't pick a slot number, the bot does, in equipment order (weapon first, then bangle). You can equip several at once by separating names with commas:</p>
 <pre><code>!equip Fire, Ice, Knights of the Round</code></pre>
 <p>Each name is processed left to right, so this fills up to three empty slots in one command. If a name isn't something you currently have a spare copy of, you'll get back:</p>
@@ -723,7 +873,7 @@
           <tbody id="hs-body"><tr><td colspan="5" class="muted">Loading...</td></tr></tbody>
         </table>
       </div>
-      <p class="muted small">Equipped Materia Power is the combined value of the materia a player has equipped. For Deathblow, which is rolled each fight, it shows the average.</p>
+      <p class="muted small">Equipped Materia Power is the combined value of the materia a player has equipped.</p>
     </section>
   </section>
 
@@ -797,7 +947,7 @@
           <tbody id="s1-hs-body"><tr><td colspan="5" class="muted">Loading...</td></tr></tbody>
         </table>
       </div>
-      <p class="muted small">Equipped Materia Power is the combined value of the materia a player has equipped. For Deathblow, which is rolled each fight, it shows the average.</p>
+      <p class="muted small">Equipped Materia Power is the combined value of the materia a player has equipped.</p>
     </section></div>
     <div data-subpanel="s1-pvp">
     <section class="section" id="s1-pvp">
@@ -836,8 +986,30 @@
       <h2>Patch Notes</h2>
       <p class="muted">Changes to the game, newest first.</p>
       <article class="patch-note">
+        <h3><time datetime="2026-12-08">8 December 2026</time></h3>
+        <ul>
+          <li>Every Final Fantasy VII materia is in the game now, including a new blue colour: Support (roll it with !rollmateria blue)</li>
+          <li>Every materia now upgrades by itself, not just the spells - Sense has two stages, Steal goes Steal, Mug, Mug(m), HP Plus has five, and every summon has five</li>
+          <li>The last stage of a materia is mastered and shows (m) after its name: Fire3(m), Sense(m), HP Plus(m), Bahamut(m)</li>
+          <li>Materia values now grow with how hard a stage is to build, so a mastered HP Plus is worth as much as Demi3 - and a mastered Bahamut is far stronger. The guide lists every chain</li>
+          <li>Deathblow is now a fixed 80 (Legendary) instead of rolling a different number every fight</li>
+          <li>The old HP Max, MP Max, Luck Max and Speed Max turned back into the Plus materia they were made from</li>
+        </ul>
+      </article>
+
+      <article class="patch-note">
+        <h3><time datetime="2026-12-08">8 December 2026</time></h3>
+        <ul>
+          <li>Spells now merge by themselves: 5 Fire become Fire2 and 2 Fire2 become Fire3, and the same for Ice, Bolt, Quake, Demi and Bio (Comet needs 3)</li>
+          <li>Your best materia are now equipped for you after every roll</li>
+          <li>Removed !upgrade and !salvage</li>
+        </ul>
+      </article>
+
+      <article class="patch-note">
         <h3><time datetime="2026-12-04">4 December 2026</time></h3>
         <ul>
+          <li>Your HP in a Boss Battle now grows with the bosses - 314 against the first, up to 9,999 by the final fights</li>
           <li>Added Boss Battle - if the person who redeemed it wins, everyone who joined gets their own chance to win; if they lose, nobody wins, so cheer them on</li>
           <li>Boss Battle is now the only way to fight a boss - the Unlock Boss Fight window is gone, and !fight just joins the open battle</li>
           <li>Jenova Birth, Jenova Life, Hojo, Ultimate Weapon and Jenova Synthesis are now normal bosses you fight through Boss Battle</li>
@@ -948,7 +1120,7 @@
     </div>
   </footer>
 
-  <script src="assets/site.js?v=0.96.0"></script>
-  <script src="assets/hiscores.js?v=0.96.0"></script>
+  <script src="assets/site.js?v=0.100.0"></script>
+  <script src="assets/hiscores.js?v=0.100.0"></script>
 </body>
 </html>

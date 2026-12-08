@@ -165,13 +165,9 @@ function mountBoards(p, url, missing) {
       progressCell.appendChild(progress);
       tr.appendChild(progressCell);
 
-      // Equipped Materia Power: a flat number (with Deathblow it's the average;
-      // hovering shows the range a fight can actually use).
+      // Equipped Materia Power: the combined value of what they have equipped.
       var powerCell = el('td', 'power-cell');
       var power = el('span', 'power-value', String(e.equippedValue));
-      var lo = e.equippedMin === undefined ? e.equippedValue : e.equippedMin;
-      var hi = e.equippedMax === undefined ? e.equippedValue : e.equippedMax;
-      if (hi > lo) power.title = 'Average ' + e.equippedValue + ' (a fight can use ' + lo + '-' + hi + ')';
       powerCell.appendChild(power);
       tr.appendChild(powerCell);
 
